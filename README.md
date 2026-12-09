@@ -1,3 +1,7 @@
+---
+name: exoARM
+description: A first-class-lever elbow exoskeleton that amplifies lifting, pushing, and pulling force to reduce workplace injury, built as a VCE Systems Engineering Unit 1 & 2 folio project.
+---
 <div align="center">
 
 # exoARM
