@@ -97,7 +97,7 @@ The project focused on hinge joints, as they are some of the most load bearing a
 - Designed the linkage using lever mathematics, torque calculations, and cosine rule based ROM analysis.
 - Modelled parts and assemblies in Autodesk Inventor.
 - Designed the control circuit in Fritzing using an Arduino Uno R3 and L298N motor driver.
-- Developed Arduino code for motor and limit-switch control.
+- Developed Arduino code for motor and rocker-switch control.
 - Manufactured components using water-jet cutting, laser cutting, and FDM 3D printing
 - Assembled and soldered electronics, using heat-shrink insulation and a multimeter for testing.
 - Compared material and component options before selecting the final design.
